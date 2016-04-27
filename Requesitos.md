@@ -1,0 +1,2 @@
+Comecei a imprimir a maquina original PRusamendel 2 e cheguei a conclusão que os manuais estão desactualizados e que montar esta maquina que me parece bastante interessante em termos de funcionamento e assemblagem visto que não precisa de peças cortadas a laser e que a estrutura me parece bastante eficiente, seria difícil. Então decidi criar uma nova versão com base na anterior com os manuais de montagem actualizados e com todos os passos. 
+
